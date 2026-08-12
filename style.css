@@ -1,0 +1,3008 @@
+/* =====================================================
+   ZONA DA BOLA
+   ESTILO PRINCIPAL
+   PRETO + VERDE PROFISSIONAL
+===================================================== */
+
+
+/* =====================================================
+   RESET
+===================================================== */
+
+* {
+
+    box-sizing: border-box;
+
+    margin: 0;
+
+    padding: 0;
+
+}
+
+
+html {
+
+    scroll-behavior: smooth;
+
+}
+
+
+body {
+
+    min-height: 100vh;
+
+    background:
+        radial-gradient(
+            circle at 50% -10%,
+            rgba(24,145,78,0.18),
+            transparent 38%
+        ),
+        linear-gradient(
+            180deg,
+            #020806 0%,
+            #04110a 48%,
+            #020604 100%
+        );
+
+    color: #f2fff8;
+
+    font-family:
+        Arial,
+        Helvetica,
+        sans-serif;
+
+}
+
+
+/* =====================================================
+   HEADER
+===================================================== */
+
+.top-header,
+header {
+
+    position: relative;
+
+    padding:
+        22px 18px 18px;
+
+    text-align: center;
+
+    background:
+        linear-gradient(
+            180deg,
+            rgba(4,18,11,0.98),
+            rgba(2,8,5,0.92)
+        );
+
+    border-bottom:
+        1px solid
+        rgba(56,220,139,0.12);
+
+}
+
+
+.logo {
+
+    font-size: 25px;
+
+    font-weight: 950;
+
+    letter-spacing: 1px;
+
+    color: #ffffff;
+
+}
+
+
+.logo span {
+
+    color: #39df89;
+
+}
+
+
+.sub {
+
+    margin-top: 6px;
+
+    color: #759889;
+
+    font-size: 11px;
+
+}
+
+
+/* =====================================================
+   CONTAINER
+===================================================== */
+
+.container {
+
+    width: min(
+        100% - 28px,
+        850px
+    );
+
+    margin:
+        0 auto;
+
+}
+
+
+/* =====================================================
+   HOME / HERO
+===================================================== */
+
+.home {
+
+    padding:
+        25px 0 40px;
+
+}
+
+
+.hero {
+
+    position: relative;
+
+    overflow: hidden;
+
+    text-align: center;
+
+    padding:
+        38px 20px 30px;
+
+    border-radius: 26px;
+
+    background:
+        radial-gradient(
+            circle at 50% 0%,
+            rgba(40,211,126,0.17),
+            transparent 48%
+        ),
+        linear-gradient(
+            145deg,
+            #0b2819,
+            #030b07
+        );
+
+    border:
+        1px solid
+        rgba(55,221,137,0.18);
+
+    box-shadow:
+        0 25px 70px
+        rgba(0,0,0,0.45);
+
+}
+
+
+.hero-glow {
+
+    position: absolute;
+
+    width: 220px;
+
+    height: 220px;
+
+    left: 50%;
+
+    top: -100px;
+
+    transform:
+        translateX(-50%);
+
+    background:
+        rgba(40,211,126,0.13);
+
+    filter:
+        blur(70px);
+
+    pointer-events: none;
+
+}
+
+
+.hero-ball {
+
+    position: relative;
+
+    font-size: 67px;
+
+    margin-bottom: 12px;
+
+    filter:
+        drop-shadow(
+            0 10px 20px
+            rgba(0,0,0,0.5)
+        );
+
+}
+
+
+.hero-badge {
+
+    display: inline-block;
+
+    padding:
+        6px 10px;
+
+    margin-bottom: 12px;
+
+    border-radius: 999px;
+
+    background:
+        rgba(47,220,137,0.10);
+
+    border:
+        1px solid
+        rgba(47,220,137,0.18);
+
+    color: #54e99b;
+
+    font-size: 9px;
+
+    font-weight: 900;
+
+    letter-spacing: 1px;
+
+}
+
+
+.hero h1 {
+
+    position: relative;
+
+    font-size: 36px;
+
+    font-weight: 950;
+
+    letter-spacing: -1px;
+
+}
+
+
+.hero h1::after {
+
+    content: "";
+
+    display: block;
+
+    width: 50px;
+
+    height: 3px;
+
+    margin:
+        9px auto 10px;
+
+    border-radius: 10px;
+
+    background:
+        linear-gradient(
+            90deg,
+            #20bd6a,
+            #64f0a5
+        );
+
+}
+
+
+.hero p {
+
+    color: #8eafa0;
+
+    font-size: 14px;
+
+}
+
+
+/* =====================================================
+   BOTÕES PRINCIPAIS
+===================================================== */
+
+.hero-buttons {
+
+    display: grid;
+
+    gap: 10px;
+
+    margin-top: 25px;
+
+}
+
+
+.btn-principal,
+.btn-secundario {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    min-height: 50px;
+
+    border-radius: 14px;
+
+    text-decoration: none;
+
+    font-size: 13px;
+
+    font-weight: 950;
+
+    transition:
+        transform .2s ease,
+        box-shadow .2s ease;
+}
+
+
+.btn-principal {
+
+    color: #031109;
+
+    background:
+        linear-gradient(
+            135deg,
+            #53efa0,
+            #19b968
+        );
+
+    box-shadow:
+        0 10px 28px
+        rgba(25,185,104,0.25);
+
+}
+
+
+.btn-secundario {
+
+    color: #dff9ea;
+
+    background:
+        linear-gradient(
+            135deg,
+            rgba(24,71,45,0.95),
+            rgba(7,25,16,0.95)
+        );
+
+    border:
+        1px solid
+        rgba(58,220,139,0.17);
+
+}
+
+
+.btn-principal:active,
+.btn-secundario:active {
+
+    transform:
+        scale(.98);
+
+}
+
+
+/* =====================================================
+   TÍTULO DE SECÇÃO
+===================================================== */
+
+.home-section {
+
+    margin-top: 28px;
+
+}
+
+
+.section-title {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    margin-bottom: 14px;
+
+}
+
+
+.section-title span {
+
+    flex: 1;
+
+    height: 1px;
+
+    background:
+        linear-gradient(
+            90deg,
+            transparent,
+            rgba(57,223,137,0.25)
+        );
+
+}
+
+
+.section-title span:last-child {
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(57,223,137,0.25),
+            transparent
+        );
+
+}
+
+
+.section-title h2 {
+
+    color: #ccebdd;
+
+    font-size: 14px;
+
+    font-weight: 900;
+
+    white-space: nowrap;
+
+}
+
+
+/* =====================================================
+   CARDS DA HOME
+===================================================== */
+
+.home-grid {
+
+    display: grid;
+
+    gap: 11px;
+
+}
+
+
+.home-card {
+
+    position: relative;
+
+    display: grid;
+
+    grid-template-columns:
+        52px
+        minmax(0,1fr)
+        25px;
+
+    align-items: center;
+
+    gap: 12px;
+
+    padding: 15px;
+
+    min-height: 86px;
+
+    border-radius: 17px;
+
+    text-decoration: none;
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(13,43,27,0.98),
+            rgba(3,12,7,0.98)
+        );
+
+    border:
+        1px solid
+        rgba(60,214,134,0.13);
+
+    box-shadow:
+        0 10px 28px
+        rgba(0,0,0,0.27);
+
+    overflow: hidden;
+
+}
+
+
+.home-card::before {
+
+    content: "";
+
+    position: absolute;
+
+    left: 0;
+
+    top: 0;
+
+    bottom: 0;
+
+    width: 3px;
+
+    background:
+        #29d67d;
+
+}
+
+
+.home-card-icon {
+
+    width: 52px;
+
+    height: 52px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-radius: 15px;
+
+    background:
+        rgba(42,211,126,0.10);
+
+    border:
+        1px solid
+        rgba(54,217,139,0.13);
+
+    font-size: 25px;
+
+}
+
+
+.home-card h3 {
+
+    color: #ffffff;
+
+    font-size: 15px;
+
+    margin-bottom: 5px;
+
+}
+
+
+.home-card p {
+
+    color: #789889;
+
+    font-size: 11px;
+
+    line-height: 1.4;
+
+}
+
+
+.card-arrow {
+
+    color: #43df8d;
+
+    font-size: 22px;
+
+    text-align: center;
+
+}
+
+
+/* CORES DOS CARDS */
+
+.home-card-jogos {
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(11,57,35,0.98),
+            rgba(3,12,7,0.98)
+        );
+
+}
+
+
+.home-card-news {
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(9,48,32,0.98),
+            rgba(3,12,7,0.98)
+        );
+
+}
+
+
+.home-card-transfer {
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(16,55,32,0.98),
+            rgba(3,12,7,0.98)
+        );
+
+}
+
+
+/* =====================================================
+   FRASE
+===================================================== */
+
+.home-quote {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 13px;
+
+    margin-top: 20px;
+
+    padding: 16px;
+
+    border-radius: 17px;
+
+    background:
+        rgba(7,25,16,0.82);
+
+    border:
+        1px solid
+        rgba(56,220,139,0.10);
+
+}
+
+
+.quote-ball {
+
+    font-size: 27px;
+
+}
+
+
+.home-quote strong {
+
+    color: #4ce697;
+
+    font-size: 11px;
+
+    letter-spacing: 1px;
+
+}
+
+
+.home-quote p {
+
+    margin-top: 4px;
+
+    color: #668374;
+
+    font-size: 10px;
+
+}
+
+
+/* =====================================================
+   VOLTAR
+===================================================== */
+
+.voltar {
+
+    display: inline-flex;
+
+    margin-top: 18px;
+
+    padding:
+        9px 12px;
+
+    border-radius: 10px;
+
+    text-decoration: none;
+
+    color: #8ce7b4;
+
+    background:
+        rgba(43,211,126,0.07);
+
+    border:
+        1px solid
+        rgba(43,211,126,0.11);
+
+    font-size: 11px;
+
+    font-weight: 800;
+
+}
+
+
+/* =====================================================
+   NOTÍCIAS / TRANSFERÊNCIAS
+===================================================== */
+
+.news-header,
+.transfer-header {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+
+    margin-top: 18px;
+
+    padding: 19px;
+
+    border-radius: 19px;
+
+    background:
+        linear-gradient(
+            145deg,
+            #103b26,
+            #030d08
+        );
+
+    border:
+        1px solid
+        rgba(55,221,137,0.16);
+
+    box-shadow:
+        0 15px 40px
+        rgba(0,0,0,0.32);
+
+}
+
+
+.news-icon,
+.transfer-icon {
+
+    width: 55px;
+
+    height: 55px;
+
+    min-width: 55px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-radius: 15px;
+
+    background:
+        rgba(45,219,132,0.10);
+
+    font-size: 27px;
+
+}
+
+
+.news-header h1,
+.transfer-header h1 {
+
+    font-size: 22px;
+
+}
+
+
+.news-header p,
+.transfer-header p {
+
+    margin-top: 5px;
+
+    color: #78998a;
+
+    font-size: 11px;
+
+    line-height: 1.4;
+
+}
+
+
+/* =====================================================
+   FOOTER
+===================================================== */
+
+footer {
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    gap: 6px;
+
+    margin-top: 30px;
+
+    padding:
+        24px 15px;
+
+    background:
+        #020806;
+
+    border-top:
+        1px solid
+        rgba(54,217,139,0.10);
+
+    color: #547364;
+
+    font-size: 10px;
+
+    text-align: center;
+
+}
+
+
+footer strong {
+
+    color: #36d98b;
+
+    font-size: 12px;
+
+}
+
+
+/* =====================================================
+   RESPONSIVO
+===================================================== */
+
+@media (min-width:600px) {
+
+    .hero-buttons {
+
+        grid-template-columns:
+            1fr 1fr 1fr;
+
+    }
+
+
+    .home-grid {
+
+        grid-template-columns:
+            repeat(3,1fr);
+
+    }
+
+
+    .home-card {
+
+        grid-template-columns:
+            52px
+            1fr;
+
+    }
+
+
+    .card-arrow {
+
+        display: none;
+
+    }
+
+}
+
+
+@media (max-width:380px) {
+
+    .container {
+
+        width:
+            min(
+                100% - 20px,
+                850px
+            );
+
+    }
+
+
+    .hero {
+
+        padding:
+            30px 14px 24px;
+
+    }
+
+
+    .hero h1 {
+
+        font-size: 30px;
+
+    }
+
+
+    .home-card {
+
+        padding: 12px;
+
+    }
+
+}
+/* =====================================================
+   CORREÇÃO FINAL DAS PÁGINAS INTERNAS
+   JOGOS • NOTÍCIAS • TRANSFERÊNCIAS
+===================================================== */
+
+
+/* =====================================================
+   JOGOS
+===================================================== */
+
+.jogo-card,
+.game-card,
+.match-card {
+
+    position: relative;
+
+    display: flex !important;
+
+    flex-direction: row !important;
+
+    align-items: center !important;
+
+    justify-content: space-between !important;
+
+    gap: 10px;
+
+    width: 100%;
+
+    min-height: 82px;
+
+    padding: 12px 14px;
+
+    margin-bottom: 9px;
+
+    border-radius: 15px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #0d3020,
+            #030b07
+        ) !important;
+
+    border:
+        1px solid
+        rgba(55,220,137,0.14);
+
+    box-shadow:
+        0 8px 25px
+        rgba(0,0,0,0.28);
+
+}
+
+
+/* ÁREA DA EQUIPA */
+
+.equipa,
+.team,
+.home-team,
+.away-team,
+.team-home,
+.team-away {
+
+    display: flex !important;
+
+    flex-direction: row !important;
+
+    align-items: center !important;
+
+    gap: 8px;
+
+    flex: 1;
+
+    min-width: 0;
+
+}
+
+
+/* EQUIPA DA ESQUERDA */
+
+.home-team,
+.team-home {
+
+    justify-content: flex-end !important;
+
+    text-align: right;
+
+}
+
+
+/* EQUIPA DA DIREITA */
+
+.away-team,
+.team-away {
+
+    justify-content: flex-start !important;
+
+    text-align: left;
+
+}
+
+
+/* ESCUDOS */
+
+.escudo,
+.team-logo,
+.club-logo,
+.team img,
+.equipa img {
+
+    width: 34px !important;
+
+    height: 34px !important;
+
+    min-width: 34px !important;
+
+    max-width: 34px !important;
+
+    max-height: 34px !important;
+
+    object-fit: contain !important;
+
+    display: block;
+
+}
+
+
+/* NOME DA EQUIPA */
+
+.team-name,
+.nome-equipa,
+.equipa-nome {
+
+    max-width: 115px;
+
+    overflow: hidden;
+
+    text-overflow: ellipsis;
+
+    white-space: nowrap;
+
+    color: #e9fff2;
+
+    font-size: 12px;
+
+    font-weight: 800;
+
+}
+
+
+/* CENTRO DO JOGO */
+
+.match-center,
+.game-center,
+.resultado,
+.match-result {
+
+    display: flex !important;
+
+    flex-direction: column !important;
+
+    align-items: center !important;
+
+    justify-content: center !important;
+
+    flex: 0 0 65px;
+
+    text-align: center;
+
+}
+
+
+/* HORA */
+
+.match-time,
+.game-time,
+.hora {
+
+    color: #58e49a;
+
+    font-size: 13px;
+
+    font-weight: 950;
+
+}
+
+
+/* RESULTADO */
+
+.score,
+.result,
+
+.match-score {
+
+    color: #ffffff;
+
+    font-size: 17px;
+
+    font-weight: 950;
+
+}
+
+
+/* AO VIVO */
+
+.live,
+.live-badge,
+.ao-vivo {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    padding:
+        4px 7px;
+
+    border-radius: 6px;
+
+    background:
+        #e92845;
+
+    color: #ffffff;
+
+    font-size: 8px;
+
+    font-weight: 950;
+
+    animation:
+        livePulse 1.5s infinite;
+
+}
+
+
+@keyframes livePulse {
+
+    0% {
+        box-shadow:
+            0 0 0 0
+            rgba(233,40,69,0.45);
+    }
+
+    70% {
+        box-shadow:
+            0 0 0 7px
+            rgba(233,40,69,0);
+    }
+
+    100% {
+        box-shadow:
+            0 0 0 0
+            rgba(233,40,69,0);
+    }
+
+}
+
+
+/* =====================================================
+   LISTA DE JOGOS
+===================================================== */
+
+#estado {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 8px;
+
+}
+
+
+/* =====================================================
+   CABEÇALHO DA COMPETIÇÃO
+===================================================== */
+
+.competicao,
+.league-header,
+.competition-header {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    padding:
+        11px 13px;
+
+    margin-top: 13px;
+
+    margin-bottom: 6px;
+
+    border-radius: 11px;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(22,92,55,0.55),
+            rgba(4,16,10,0.35)
+        );
+
+    border-left:
+        3px solid
+        #31d982;
+
+    color: #c9edda;
+
+    font-size: 11px;
+
+    font-weight: 900;
+
+}
+
+
+/* =====================================================
+   NOTÍCIAS — HORIZONTAL
+===================================================== */
+
+.noticia-card {
+
+    display: grid !important;
+
+    grid-template-columns:
+        115px
+        minmax(0,1fr) !important;
+
+    align-items: stretch;
+
+    min-height: 112px;
+
+}
+
+
+.noticia-card > img {
+
+    width: 115px !important;
+
+    height: 100% !important;
+
+    min-height: 112px !important;
+
+    object-fit: cover;
+
+}
+
+
+.noticia-card-content {
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    min-width: 0;
+
+    padding: 11px 13px !important;
+
+}
+
+
+.noticia-card h3 {
+
+    display: -webkit-box;
+
+    -webkit-line-clamp: 2;
+
+    -webkit-box-orient: vertical;
+
+    overflow: hidden;
+
+    margin: 5px 0;
+
+    font-size: 13px;
+
+}
+
+
+.noticia-card p {
+
+    display: -webkit-box;
+
+    -webkit-line-clamp: 2;
+
+    -webkit-box-orient: vertical;
+
+    overflow: hidden;
+
+}
+
+
+/* =====================================================
+   TRANSFERÊNCIAS — HORIZONTAL
+===================================================== */
+
+.transfer-card {
+
+    display: grid !important;
+
+    grid-template-columns:
+        45px
+        minmax(0,1fr)
+        auto;
+
+    align-items: center;
+
+    gap: 12px;
+
+    min-height: 82px;
+
+    padding: 12px !important;
+
+}
+
+
+.transfer-card-header {
+
+    display: contents !important;
+
+}
+
+
+.transfer-card-player {
+
+    display: contents !important;
+
+}
+
+
+.transfer-card-player img,
+.transfer-small-placeholder {
+
+    grid-column: 1;
+
+    width: 42px !important;
+
+    height: 42px !important;
+
+    min-width: 42px !important;
+
+    border-radius: 50%;
+
+}
+
+
+.transfer-card-player strong {
+
+    grid-column: 2;
+
+    font-size: 13px;
+
+}
+
+
+.transfer-route {
+
+    grid-column: 2;
+
+    display: flex !important;
+
+    align-items: center;
+
+    justify-content: flex-start;
+
+    gap: 6px;
+
+    margin: 3px 0 0;
+
+    padding: 0;
+
+    background: none;
+
+    border: 0;
+
+    font-size: 10px;
+
+}
+
+
+.transfer-route b {
+
+    font-size: 14px;
+
+}
+
+
+.transfer-bottom {
+
+    grid-column: 3;
+
+    grid-row: 1 / span 2;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: flex-end;
+
+    gap: 5px;
+
+    margin: 0;
+
+    padding: 0;
+
+    border: 0;
+
+}
+
+
+.transfer-card-header .transfer-tag {
+
+    position: absolute;
+
+    right: 10px;
+
+    top: 8px;
+
+}
+
+
+/* =====================================================
+   DESTAQUE DE TRANSFERÊNCIA
+===================================================== */
+
+.transfer-feature {
+
+    padding: 17px !important;
+
+}
+
+
+.transfer-player {
+
+    flex-direction: row !important;
+
+    align-items: center;
+
+}
+
+
+.transfer-player img,
+.transfer-player-placeholder {
+
+    width: 55px !important;
+
+    height: 55px !important;
+
+    min-width: 55px !important;
+
+}
+
+
+.transfer-move {
+
+    display: grid !important;
+
+    grid-template-columns:
+        minmax(0,1fr)
+        35px
+        minmax(0,1fr) !important;
+
+    align-items: center;
+
+}
+
+
+/* =====================================================
+   TÍTULOS DAS PÁGINAS
+===================================================== */
+
+.titulo-jogos {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    margin-top: 20px;
+
+    padding: 17px;
+
+    border-radius: 17px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #0e3824,
+            #030b07
+        );
+
+    border:
+        1px solid
+        rgba(55,220,137,0.15);
+
+}
+
+
+.titulo-jogos h1 {
+
+    font-size: 22px;
+
+    color: #ffffff;
+
+}
+
+
+/* =====================================================
+   DATA DOS JOGOS
+===================================================== */
+
+.datebar {
+
+    display: grid !important;
+
+    grid-template-columns:
+        44px
+        minmax(0,1fr)
+        44px;
+
+    align-items: center;
+
+    gap: 8px;
+
+    margin: 14px 0;
+
+}
+
+
+.datebar button {
+
+    width: 44px;
+
+    height: 44px;
+
+    border: 0;
+
+    border-radius: 12px;
+
+    background:
+        #0d3421;
+
+    color: #53e99b;
+
+    font-size: 25px;
+
+    font-weight: bold;
+
+}
+
+
+.datebox {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    min-height: 44px;
+
+    border-radius: 12px;
+
+    background:
+        #071b10;
+
+    border:
+        1px solid
+        rgba(55,220,137,0.12);
+
+    color: #dff8e9;
+
+    font-size: 12px;
+
+    font-weight: 900;
+
+}
+
+
+/* =====================================================
+   FILTROS DOS JOGOS
+===================================================== */
+
+.filters {
+
+    display: flex !important;
+
+    flex-direction: row !important;
+
+    gap: 7px;
+
+    overflow-x: auto;
+
+    padding-bottom: 8px;
+
+    scrollbar-width: none;
+
+}
+
+
+.filters::-webkit-scrollbar {
+
+    display: none;
+
+}
+
+
+.filtro {
+
+    flex: 0 0 auto;
+
+    border: 1px solid
+        rgba(255,255,255,0.07);
+
+    border-radius: 999px;
+
+    padding:
+        8px 12px;
+
+    background:
+        rgba(255,255,255,0.04);
+
+    color: #9bb8a8;
+
+    font-size: 10px;
+
+    font-weight: 850;
+
+}
+
+
+.filtro.ativo {
+
+    background:
+        #22c970;
+
+    border-color:
+        #35df89;
+
+    color: #031109;
+
+}
+
+
+/* =====================================================
+   MOBILE
+===================================================== */
+
+@media (max-width:600px) {
+
+    .jogo-card,
+    .game-card,
+    .match-card {
+
+        min-height: 74px;
+
+        padding:
+            9px 8px;
+
+        gap: 5px;
+
+    }
+
+
+    .escudo,
+    .team-logo,
+    .club-logo,
+    .team img,
+    .equipa img {
+
+        width: 29px !important;
+
+        height: 29px !important;
+
+        min-width: 29px !important;
+
+        max-width: 29px !important;
+
+        max-height: 29px !important;
+
+    }
+
+
+    .team-name,
+    .nome-equipa,
+    .equipa-nome {
+
+        max-width: 82px;
+
+        font-size: 10px;
+
+    }
+
+
+    .match-center,
+    .game-center,
+    .resultado,
+    .match-result {
+
+        flex-basis: 52px;
+
+    }
+
+
+    .match-time,
+    .game-time,
+    .hora {
+
+        font-size: 11px;
+
+    }
+
+
+    .score,
+    .result,
+    .match-score {
+
+        font-size: 15px;
+
+    }
+
+
+    .noticia-card {
+
+        grid-template-columns:
+            100px
+            minmax(0,1fr) !important;
+
+    }
+
+
+    .noticia-card > img {
+
+        width: 100px !important;
+
+        min-height: 105px !important;
+
+    }
+
+
+    .transfer-card {
+
+        grid-template-columns:
+            40px
+            minmax(0,1fr)
+            auto;
+
+        gap: 9px;
+
+    }
+
+
+    .transfer-card-player img,
+    .transfer-small-placeholder {
+
+        width: 38px !important;
+
+        height: 38px !important;
+
+        min-width: 38px !important;
+
+    }
+
+}
+
+
+@media (max-width:380px) {
+
+    .escudo,
+    .team-logo,
+    .club-logo,
+    .team img,
+    .equipa img {
+
+        width: 26px !important;
+
+        height: 26px !important;
+
+        min-width: 26px !important;
+
+    }
+
+
+    .team-name,
+    .nome-equipa,
+    .equipa-nome {
+
+        max-width: 68px;
+
+        font-size: 9px;
+
+    }
+
+
+    .match-center,
+    .game-center,
+    .resultado,
+    .match-result {
+
+        flex-basis: 45px;
+
+    }
+
+}
+/* =====================================================
+   ZONA DA BOLA — UI PROFISSIONAL
+   CORREÇÃO DOS CARDS INTERNOS
+===================================================== */
+
+
+/* =====================================================
+   PÁGINAS INTERNAS
+===================================================== */
+
+main.container {
+
+    padding-bottom: 30px;
+
+}
+
+
+/* =====================================================
+   BARRAS DE FILTRO
+===================================================== */
+
+.filters,
+.news-filters,
+.transfer-filters {
+
+    display: flex !important;
+
+    flex-direction: row !important;
+
+    align-items: center !important;
+
+    gap: 8px !important;
+
+    width: 100%;
+
+    overflow-x: auto;
+
+    padding: 5px 1px 12px;
+
+    margin-top: 10px;
+
+    scrollbar-width: none;
+
+}
+
+
+.filters::-webkit-scrollbar,
+.news-filters::-webkit-scrollbar,
+.transfer-filters::-webkit-scrollbar {
+
+    display: none;
+
+}
+
+
+.filtro,
+.news-filter,
+.transfer-filter {
+
+    flex: 0 0 auto !important;
+
+    display: inline-flex !important;
+
+    align-items: center;
+
+    justify-content: center;
+
+    min-height: 34px;
+
+    padding:
+        0 13px !important;
+
+    border-radius: 9px !important;
+
+    border:
+        1px solid
+        rgba(89,210,143,0.13) !important;
+
+    background:
+        linear-gradient(
+            180deg,
+            rgba(22,53,36,0.95),
+            rgba(7,22,14,0.95)
+        ) !important;
+
+    color: #9ebdad !important;
+
+    font-size: 10px !important;
+
+    font-weight: 800 !important;
+
+    white-space: nowrap;
+
+}
+
+
+.filtro.ativo,
+.news-filter.ativo,
+.transfer-filter.ativo {
+
+    background:
+        linear-gradient(
+            135deg,
+            #39e38b,
+            #159b57
+        ) !important;
+
+    color: #031109 !important;
+
+    border-color:
+        #42e596 !important;
+
+    box-shadow:
+        0 5px 14px
+        rgba(25,185,104,0.18);
+
+}
+
+
+/* =====================================================
+   PESQUISA PROFISSIONAL
+===================================================== */
+
+.search,
+.news-search,
+.transfer-search {
+
+    display: flex !important;
+
+    align-items: center;
+
+    gap: 8px;
+
+    width: 100%;
+
+    margin:
+        5px 0 16px;
+
+}
+
+
+.search input,
+.news-search input,
+.transfer-search input {
+
+    flex: 1;
+
+    width: 100%;
+
+    height: 42px;
+
+    padding:
+        0 13px;
+
+    border-radius: 11px;
+
+    border:
+        1px solid
+        rgba(81,201,135,0.13);
+
+    outline: none;
+
+    background:
+        #06140c;
+
+    color: #eafff2;
+
+    font-size: 11px;
+
+}
+
+
+.search input:focus,
+.news-search input:focus,
+.transfer-search input:focus {
+
+    border-color:
+        rgba(61,225,139,0.42);
+
+    box-shadow:
+        0 0 0 3px
+        rgba(45,211,126,0.06);
+
+}
+
+
+.search button,
+.news-search button,
+.transfer-search button {
+
+    flex: 0 0 42px;
+
+    width: 42px;
+
+    height: 42px;
+
+    border: 0;
+
+    border-radius: 11px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #31dc82,
+            #10854a
+        );
+
+    color: #031109;
+
+    font-size: 19px;
+
+    font-weight: 900;
+
+}
+
+
+/* =====================================================
+   JOGO — CARD PRINCIPAL
+===================================================== */
+
+.jogo-card,
+.game-card,
+.match-card {
+
+    position: relative;
+
+    display: grid !important;
+
+    grid-template-columns:
+        minmax(0,1fr)
+        72px
+        minmax(0,1fr) !important;
+
+    align-items: center !important;
+
+    width: 100%;
+
+    min-height: 88px;
+
+    padding:
+        12px 10px;
+
+    margin:
+        0 0 8px;
+
+    border-radius: 14px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #0c2a1b 0%,
+            #06160d 100%
+        ) !important;
+
+    border:
+        1px solid
+        rgba(63,214,134,0.13);
+
+    box-shadow:
+        0 8px 22px
+        rgba(0,0,0,0.26);
+
+}
+
+
+/* =====================================================
+   EQUIPAS
+===================================================== */
+
+.home-team,
+.team-home {
+
+    display: flex !important;
+
+    flex-direction: row !important;
+
+    align-items: center !important;
+
+    justify-content: flex-end !important;
+
+    gap: 8px;
+
+    min-width: 0;
+
+    text-align: right;
+
+}
+
+
+.away-team,
+.team-away {
+
+    display: flex !important;
+
+    flex-direction: row !important;
+
+    align-items: center !important;
+
+    justify-content: flex-start !important;
+
+    gap: 8px;
+
+    min-width: 0;
+
+    text-align: left;
+
+}
+
+
+/* =====================================================
+   ESCUDO
+===================================================== */
+
+.home-team img,
+.away-team img,
+.team-home img,
+.team-away img,
+.jogo-card img,
+.game-card img,
+.match-card img {
+
+    width: 32px !important;
+
+    height: 32px !important;
+
+    min-width: 32px !important;
+
+    max-width: 32px !important;
+
+    min-height: 32px !important;
+
+    max-height: 32px !important;
+
+    object-fit: contain !important;
+
+    flex: 0 0 32px;
+
+}
+
+
+/* =====================================================
+   NOME DAS EQUIPAS
+===================================================== */
+
+.home-team span,
+.away-team span,
+.team-home span,
+.team-away span,
+.team-name,
+.nome-equipa,
+.equipa-nome {
+
+    color: #eafff2;
+
+    font-size: 11px;
+
+    font-weight: 850;
+
+    line-height: 1.2;
+
+}
+
+
+/* =====================================================
+   CENTRO
+===================================================== */
+
+.match-center,
+.game-center,
+.resultado,
+.match-result {
+
+    display: flex !important;
+
+    flex-direction: column !important;
+
+    align-items: center !important;
+
+    justify-content: center !important;
+
+    width: 72px;
+
+    text-align: center;
+
+}
+
+
+.match-time,
+.game-time,
+.hora {
+
+    color: #61dfa0;
+
+    font-size: 11px;
+
+    font-weight: 900;
+
+    margin-bottom: 4px;
+
+}
+
+
+.score,
+.result,
+.match-score {
+
+    color: #ffffff;
+
+    font-size: 16px;
+
+    font-weight: 950;
+
+    letter-spacing: .5px;
+
+}
+
+
+/* =====================================================
+   AO VIVO
+===================================================== */
+
+.live,
+.live-badge,
+.ao-vivo {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 4px;
+
+    padding:
+        4px 7px;
+
+    margin-bottom: 4px;
+
+    border-radius: 5px;
+
+    background:
+        #df2745;
+
+    color: white;
+
+    font-size: 7px;
+
+    font-weight: 950;
+
+    letter-spacing: .4px;
+
+}
+
+
+/* =====================================================
+   CABEÇALHO DA COMPETIÇÃO
+===================================================== */
+
+.competicao,
+.league-header,
+.competition-header {
+
+    display: flex !important;
+
+    flex-direction: row !important;
+
+    align-items: center !important;
+
+    justify-content: space-between !important;
+
+    width: 100%;
+
+    min-height: 40px;
+
+    margin:
+        13px 0 7px;
+
+    padding:
+        0 12px;
+
+    border-radius: 10px;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(20,77,47,0.85),
+            rgba(5,19,12,0.75)
+        );
+
+    border:
+        1px solid
+        rgba(63,214,134,0.10);
+
+    border-left:
+        3px solid
+        #34dc87;
+
+    color: #d9f5e5;
+
+    font-size: 10px;
+
+    font-weight: 900;
+
+}
+
+
+/* =====================================================
+   DATA
+===================================================== */
+
+.datebar {
+
+    display: grid !important;
+
+    grid-template-columns:
+        42px
+        minmax(0,1fr)
+        42px;
+
+    align-items: center;
+
+    gap: 8px;
+
+    margin:
+        10px 0 12px;
+
+}
+
+
+.datebar button {
+
+    width: 42px;
+
+    height: 42px;
+
+    border: 0;
+
+    border-radius: 10px;
+
+    background:
+        #0b2b1b;
+
+    color: #4de594;
+
+    font-size: 23px;
+
+}
+
+
+.datebox {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    min-height: 42px;
+
+    border-radius: 10px;
+
+    background:
+        #06170d;
+
+    border:
+        1px solid
+        rgba(63,214,134,0.10);
+
+    color: #d9f6e5;
+
+    font-size: 11px;
+
+    font-weight: 900;
+
+}
+
+
+/* =====================================================
+   NOTÍCIAS
+===================================================== */
+
+.noticias-area {
+
+    display: grid !important;
+
+    grid-template-columns:
+        1fr !important;
+
+    gap: 9px !important;
+
+}
+
+
+.noticia-card {
+
+    position: relative;
+
+    display: grid !important;
+
+    grid-template-columns:
+        112px
+        minmax(0,1fr) !important;
+
+    align-items: stretch !important;
+
+    width: 100%;
+
+    min-height: 108px;
+
+    overflow: hidden;
+
+    margin: 0;
+
+    border-radius: 14px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #0b2819,
+            #04100a
+        ) !important;
+
+    border:
+        1px solid
+        rgba(63,214,134,0.12);
+
+}
+
+
+.noticia-card > img {
+
+    display: block;
+
+    width: 112px !important;
+
+    height: 108px !important;
+
+    min-height: 108px !important;
+
+    object-fit: cover !important;
+
+}
+
+
+.noticia-card-content {
+
+    display: flex !important;
+
+    flex-direction: column !important;
+
+    justify-content: center !important;
+
+    min-width: 0;
+
+    padding:
+        10px 12px !important;
+
+}
+
+
+.noticia-tag {
+
+    width: fit-content;
+
+    padding:
+        4px 7px;
+
+    border-radius: 5px;
+
+    background:
+        rgba(50,220,135,0.12);
+
+    color: #50df96;
+
+    font-size: 7px;
+
+    font-weight: 950;
+
+}
+
+
+.noticia-card h3 {
+
+    margin:
+        5px 0;
+
+    color: #f1fff7;
+
+    font-size: 12px;
+
+    line-height: 1.35;
+
+}
+
+
+.noticia-card p {
+
+    margin: 0;
+
+    color: #718e7d;
+
+    font-size: 9px;
+
+    line-height: 1.4;
+
+}
+
+
+.noticia-meta {
+
+    margin-top: 6px;
+
+    color: #547364;
+
+    font-size: 8px;
+
+}
+
+
+/* =====================================================
+   TRANSFERÊNCIAS
+===================================================== */
+
+.transfer-area {
+
+    display: grid !important;
+
+    gap: 8px !important;
+
+}
+
+
+.transfer-card {
+
+    position: relative;
+
+    display: grid !important;
+
+    grid-template-columns:
+        44px
+        minmax(0,1fr)
+        70px !important;
+
+    align-items: center !important;
+
+    gap: 10px;
+
+    min-height: 78px;
+
+    padding:
+        11px;
+
+    border-radius: 14px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #0b2819,
+            #04100a
+        ) !important;
+
+    border:
+        1px solid
+        rgba(63,214,134,0.12);
+
+}
+
+
+.transfer-card-player img,
+.transfer-small-placeholder {
+
+    width: 42px !important;
+
+    height: 42px !important;
+
+    min-width: 42px !important;
+
+    object-fit: cover;
+
+    border-radius: 50%;
+
+}
+
+
+.transfer-card-player strong {
+
+    display: block;
+
+    color: #effff6;
+
+    font-size: 12px;
+
+}
+
+
+.transfer-route {
+
+    display: flex !important;
+
+    align-items: center !important;
+
+    justify-content: flex-start !important;
+
+    gap: 6px;
+
+    margin: 4px 0 0 !important;
+
+    padding: 0 !important;
+
+    background: transparent !important;
+
+    border: 0 !important;
+
+    color: #789789;
+
+    font-size: 9px;
+
+}
+
+
+.transfer-route b {
+
+    color: #3dde8b;
+
+    font-size: 13px;
+
+}
+
+
+.transfer-bottom {
+
+    display: flex !important;
+
+    flex-direction: column !important;
+
+    align-items: flex-end !important;
+
+    justify-content: center;
+
+    gap: 4px;
+
+    margin: 0 !important;
+
+    padding: 0 !important;
+
+    border: 0 !important;
+
+}
+
+
+.transfer-bottom span {
+
+    color: #4fe297;
+
+    font-size: 9px;
+
+    font-weight: 900;
+
+}
+
+
+/* =====================================================
+   MOBILE
+===================================================== */
+
+@media (max-width:600px) {
+
+    .jogo-card,
+    .game-card,
+    .match-card {
+
+        grid-template-columns:
+            minmax(0,1fr)
+            58px
+            minmax(0,1fr) !important;
+
+        min-height: 76px;
+
+        padding:
+            9px 7px;
+
+    }
+
+
+    .home-team,
+    .team-home,
+    .away-team,
+    .team-away {
+
+        gap: 5px;
+
+    }
+
+
+    .home-team img,
+    .away-team img,
+    .team-home img,
+    .team-away img,
+    .jogo-card img,
+    .game-card img,
+    .match-card img {
+
+        width: 28px !important;
+
+        height: 28px !important;
+
+        min-width: 28px !important;
+
+        max-width: 28px !important;
+
+        min-height: 28px !important;
+
+        max-height: 28px !important;
+
+    }
+
+
+    .home-team span,
+    .away-team span,
+    .team-home span,
+    .team-away span,
+    .team-name,
+    .nome-equipa,
+    .equipa-nome {
+
+        font-size: 9px;
+
+    }
+
+
+    .match-center,
+    .game-center,
+    .resultado,
+    .match-result {
+
+        width: 58px;
+
+    }
+
+
+    .score,
+    .result,
+    .match-score {
+
+        font-size: 14px;
+
+    }
+
+
+    .noticia-card {
+
+        grid-template-columns:
+            96px
+            minmax(0,1fr) !important;
+
+        min-height: 96px;
+
+    }
+
+
+    .noticia-card > img {
+
+        width: 96px !important;
+
+        height: 96px !important;
+
+        min-height: 96px !important;
+
+    }
+
+
+    .transfer-card {
+
+        grid-template-columns:
+            40px
+            minmax(0,1fr)
+            62px !important;
+
+    }
+
+}
+
+
+@media (max-width:380px) {
+
+    .jogo-card,
+    .game-card,
+    .match-card {
+
+        grid-template-columns:
+            minmax(0,1fr)
+            50px
+            minmax(0,1fr) !important;
+
+    }
+
+
+    .home-team img,
+    .away-team img,
+    .team-home img,
+    .team-away img,
+    .jogo-card img,
+    .game-card img,
+    .match-card img {
+
+        width: 25px !important;
+
+        height: 25px !important;
+
+        min-width: 25px !important;
+
+    }
+
+
+    .home-team span,
+    .away-team span,
+    .team-home span,
+    .team-away span {
+
+        font-size: 8px;
+
+    }
+
+
+    .match-center,
+    .game-center,
+    .resultado,
+    .match-result {
+
+        width: 50px;
+
+    }
+
+}
+/* =====================================================
+   ZONA DA BOLA
+   AJUSTE DAS IMAGENS — TRANSFERÊNCIAS
+===================================================== */
+
+
+/* IMAGEM DO DESTAQUE */
+
+.transfer-feature-image {
+
+    width: 100%;
+
+    height: 280px;
+
+    object-fit: cover;
+
+    display: block;
+
+    border-radius: 18px 18px 0 0;
+
+}
+
+
+/* CARD NORMAL */
+
+.transfer-card-image {
+
+    width: 100%;
+
+    height: 150px;
+
+    overflow: hidden;
+
+    border-radius: 14px 14px 0 0;
+
+}
+
+
+.transfer-card-image img {
+
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+
+    display: block;
+
+}
+
+
+/* MOBILE */
+
+@media (
+    max-width: 600px
+) {
+
+    .transfer-feature-image {
+
+        height: 190px;
+
+    }
+
+
+    .transfer-card-image {
+
+        height: 120px;
+
+    }
+
+}
+/* =====================================================
+   ZONA DA BOLA
+   AJUSTE DAS IMAGENS — NOTÍCIAS
+===================================================== */
+
+
+/* NOTÍCIA EM DESTAQUE */
+
+.noticia-feature img {
+
+    width: 100%;
+
+    height: 260px;
+
+    object-fit: cover;
+
+    display: block;
+
+}
+
+
+/* CARDS DE NOTÍCIAS */
+
+.noticia-card > img {
+
+    width: 100%;
+
+    height: 150px;
+
+    object-fit: cover;
+
+    display: block;
+
+}
+
+
+/* PÁGINA INTERNA DA NOTÍCIA */
+
+.noticia-interna-imagem {
+
+    width: 100%;
+
+    max-height: 380px;
+
+    object-fit: cover;
+
+    display: block;
+
+    border-radius: 16px;
+
+}
+
+
+/* MOBILE */
+
+@media (
+    max-width: 600px
+) {
+
+    .noticia-feature img {
+
+        height: 190px;
+
+    }
+
+
+    .noticia-card > img {
+
+        height: 115px;
+
+    }
+
+
+    .noticia-interna-imagem {
+
+        height: 210px;
+
+        max-height: 210px;
+
+    }
+
+}

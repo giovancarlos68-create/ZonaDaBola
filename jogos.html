@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="pt">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Zona da Bola - Jogos</title>
+
+    <link
+        rel="stylesheet"
+        href="style.css"
+    >
+
+</head>
+
+
+<body>
+
+
+<header>
+
+    <div class="logo">
+        ⚽ ZONA <span>DA BOLA</span>
+    </div>
+
+    <div class="sub">
+        Jogos • Resultados • Futebol ao vivo
+    </div>
+
+</header>
+
+
+<main class="container">
+
+
+    <a
+        href="index.html"
+        class="voltar"
+    >
+        ← Início
+    </a>
+
+
+    <div class="titulo-jogos">
+
+        <span class="titulo-bola">
+            ⚽
+        </span>
+
+        <div>
+
+            <h1>
+                Jogos de Futebol
+            </h1>
+
+            <p class="descricao">
+                Jogos, resultados e futebol ao vivo.
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <!-- DATA -->
+
+    <div class="datebar">
+
+        <button
+            id="diaAnterior"
+            type="button"
+        >
+            ‹
+        </button>
+
+
+        <div
+            class="datebox"
+            id="dataAtual"
+        >
+            A carregar...
+        </div>
+
+
+        <button
+            id="diaSeguinte"
+            type="button"
+        >
+            ›
+        </button>
+
+    </div>
+
+
+    <!-- FILTROS -->
+
+    <div
+        class="filters"
+        id="filtros"
+    >
+
+        <button
+            class="filtro ativo"
+            data-filtro="todos"
+            type="button"
+        >
+            ⚽ Todos
+        </button>
+
+
+        <button
+            class="filtro"
+            data-filtro="angola"
+            type="button"
+        >
+            🇦🇴 Angola
+        </button>
+
+
+        <button
+            class="filtro"
+            data-filtro="portugal"
+            type="button"
+        >
+            🇵🇹 Portugal
+        </button>
+
+
+        <button
+            class="filtro"
+            data-filtro="brasil"
+            type="button"
+        >
+            🇧🇷 Brasil
+        </button>
+
+
+        <button
+            class="filtro"
+            data-filtro="premier"
+            type="button"
+        >
+            🏴 Premier
+        </button>
+
+
+        <button
+            class="filtro"
+            data-filtro="laliga"
+            type="button"
+        >
+            🇪🇸 La Liga
+        </button>
+
+
+        <button
+            class="filtro"
+            data-filtro="seriea"
+            type="button"
+        >
+            🇮🇹 Serie A
+        </button>
+
+
+        <button
+            class="filtro"
+            data-filtro="bundesliga"
+            type="button"
+        >
+            🇩🇪 Bundesliga
+        </button>
+
+
+        <button
+            class="filtro"
+            data-filtro="ligue1"
+            type="button"
+        >
+            🇫🇷 Ligue 1
+        </button>
+
+
+        <button
+            class="filtro"
+            data-filtro="champions"
+            type="button"
+        >
+            🏆 Champions
+        </button>
+
+
+        <button
+            class="filtro"
+            data-filtro="europa"
+            type="button"
+        >
+            🏆 Europa
+        </button>
+
+
+        <button
+            class="filtro"
+            data-filtro="amigaveis"
+            type="button"
+        >
+            🤝 Amigáveis
+        </button>
+
+    </div>
+
+
+    <!-- PESQUISA -->
+
+    <div class="search">
+
+        <input
+            id="pesquisa"
+            type="text"
+            placeholder="🔎 Procurar equipa..."
+            autocomplete="off"
+        >
+
+
+        <button
+            id="botaoAtualizar"
+            type="button"
+            title="Atualizar jogos"
+        >
+            ↻
+        </button>
+
+    </div>
+
+
+    <!-- AO VIVO -->
+
+    <section id="areaLive"></section>
+
+
+    <!-- JOGOS -->
+
+    <section id="estado">
+
+        <div class="carregando">
+
+            <div class="spinner"></div>
+
+            <p>
+                A procurar jogos...
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- DIAGNÓSTICO -->
+
+    <section id="diagnostico">
+
+        <div class="diag-head">
+            🔧 Estado das fontes
+        </div>
+
+
+        <div
+            class="diag-item"
+            id="diagESPN"
+        >
+            ⏳ ESPN: ainda não testado
+        </div>
+
+
+        <div
+            class="diag-item"
+            id="diagOpen"
+        >
+            ⏳ OpenLigaDB: reserva
+        </div>
+
+
+        <div
+            class="diag-item"
+            id="diagTotal"
+        >
+            📊 Jogos encontrados: 0
+        </div>
+
+    </section>
+
+
+    <div
+        class="last-update"
+        id="ultimaAtualizacao"
+    >
+        —
+    </div>
+
+
+</main>
+
+
+<!-- DETALHES -->
+
+<div
+    class="detail"
+    id="detalhes"
+>
+
+    <div class="detail-box">
+
+
+        <div class="detail-head">
+
+            <strong id="detailTitle">
+                Detalhes da partida
+            </strong>
+
+
+            <button
+                class="close"
+                id="fecharDetalhes"
+                type="button"
+            >
+                ×
+            </button>
+
+        </div>
+
+
+        <div
+            class="detail-content"
+            id="detailContent"
+        >
+
+            A carregar...
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- BOTÃO FLUTUANTE -->
+
+<button
+    id="botaoFlutuante"
+    type="button"
+    title="Atualizar"
+>
+    ↻
+</button>
+
+
+<script
+    src="jogos.js"
+    defer
+></script>
+
+
+</body>
+</html>

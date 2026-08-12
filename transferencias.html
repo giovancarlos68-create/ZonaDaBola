@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="pt">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Zona da Bola - Transferências</title>
+
+    <link
+        rel="stylesheet"
+        href="style.css"
+    >
+
+</head>
+
+
+<body>
+
+
+<header>
+
+    <div class="logo">
+        ⚽ ZONA <span>DA BOLA</span>
+    </div>
+
+    <div class="sub">
+        Transferências • Mercado • Futebol
+    </div>
+
+</header>
+
+
+<main class="container">
+
+
+    <!-- VOLTAR -->
+
+    <a
+        href="index.html"
+        class="voltar"
+    >
+        ← Início
+    </a>
+
+
+    <!-- CABEÇALHO -->
+
+    <section class="transfer-header">
+
+        <div class="transfer-icon">
+            🔄
+        </div>
+
+        <div>
+
+            <h1>
+                Mercado de Transferências
+            </h1>
+
+            <p>
+                Entradas, saídas, rumores e
+                transferências confirmadas.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- FILTROS -->
+
+    <div
+        class="transfer-filters"
+        id="transferFilters"
+    >
+
+        <button
+            class="transfer-filter ativo"
+            data-tipo="todos"
+            type="button"
+        >
+            🔥 Todos
+        </button>
+
+
+        <button
+            class="transfer-filter"
+            data-tipo="confirmadas"
+            type="button"
+        >
+            ✅ Confirmadas
+        </button>
+
+
+        <button
+            class="transfer-filter"
+            data-tipo="rumores"
+            type="button"
+        >
+            💭 Rumores
+        </button>
+
+
+        <button
+            class="transfer-filter"
+            data-tipo="entradas"
+            type="button"
+        >
+            🟢 Entradas
+        </button>
+
+
+        <button
+            class="transfer-filter"
+            data-tipo="saidas"
+            type="button"
+        >
+            🔴 Saídas
+        </button>
+
+    </div>
+
+
+    <!-- PESQUISA -->
+
+    <div class="transfer-search">
+
+        <input
+            id="transferPesquisa"
+            type="text"
+            placeholder="🔎 Procurar jogador ou clube..."
+            autocomplete="off"
+        >
+
+
+        <button
+            id="transferAtualizar"
+            type="button"
+            title="Atualizar transferências"
+        >
+            ↻
+        </button>
+
+    </div>
+
+
+    <!-- DESTAQUE -->
+
+    <section
+        id="transferDestaque"
+        class="transfer-destaque"
+    ></section>
+
+
+    <!-- LISTA -->
+
+    <section
+        id="transferArea"
+        class="transfer-area"
+    >
+
+        <div class="carregando">
+
+            <div class="spinner"></div>
+
+            <p>
+                A procurar transferências...
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- ESTADO -->
+
+    <div
+        id="transferEstado"
+        class="transfer-estado"
+    ></div>
+
+
+    <!-- ATUALIZAÇÃO -->
+
+    <div
+        id="transferAtualizacao"
+        class="last-update"
+    >
+        —
+    </div>
+
+
+</main>
+
+
+<footer>
+
+    © Zona da Bola Giovan Doms
+
+</footer>
+
+
+<script
+    src="transferencias.js"
+    defer
+></script>
+
+
+</body>
+</html>

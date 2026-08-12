@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="pt">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Zona da Bola - Notícias</title>
+
+    <link
+        rel="stylesheet"
+        href="style.css"
+    >
+
+</head>
+
+
+<body>
+
+
+<header>
+
+    <div class="logo">
+        ⚽ ZONA <span>DA BOLA</span>
+    </div>
+
+    <div class="sub">
+        Notícias • Futebol • Mercado
+    </div>
+
+</header>
+
+
+<main class="container">
+
+
+    <!-- VOLTAR -->
+
+    <a
+        href="index.html"
+        class="voltar"
+    >
+        ← Início
+    </a>
+
+
+    <!-- CABEÇALHO -->
+
+    <section class="news-header">
+
+        <div class="news-icon">
+            📰
+        </div>
+
+        <div>
+
+            <h1>
+                Últimas Notícias
+            </h1>
+
+            <p>
+                As principais notícias
+                do mundo do futebol.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- FILTROS -->
+
+    <div
+        class="news-filters"
+        id="newsFilters"
+    >
+
+        <button
+            class="news-filter ativo"
+            data-categoria="futebol"
+            type="button"
+        >
+            ⚽ Futebol
+        </button>
+
+
+        <button
+            class="news-filter"
+            data-categoria="transferencias"
+            type="button"
+        >
+            🔄 Transferências
+        </button>
+
+
+        <button
+            class="news-filter"
+            data-categoria="champions"
+            type="button"
+        >
+            🏆 Champions
+        </button>
+
+
+        <button
+            class="news-filter"
+            data-categoria="real"
+            type="button"
+        >
+            ⚪ Real Madrid
+        </button>
+
+
+        <button
+            class="news-filter"
+            data-categoria="barcelona"
+            type="button"
+        >
+            🔵 Barcelona
+        </button>
+
+
+        <button
+            class="news-filter"
+            data-categoria="premier"
+            type="button"
+        >
+            🏴 Premier League
+        </button>
+
+    </div>
+
+
+    <!-- PESQUISA -->
+
+    <div class="news-search">
+
+        <input
+            id="newsPesquisa"
+            type="text"
+            placeholder="🔎 Procurar notícia..."
+            autocomplete="off"
+        >
+
+
+        <button
+            id="newsAtualizar"
+            type="button"
+            title="Atualizar notícias"
+        >
+            ↻
+        </button>
+
+    </div>
+
+
+    <!-- DESTAQUE -->
+
+    <section
+        id="noticiaDestaque"
+        class="noticia-destaque"
+    >
+
+    </section>
+
+
+    <!-- LISTA -->
+
+    <section
+        id="noticiasArea"
+        class="noticias-area"
+    >
+
+        <div class="carregando">
+
+            <div class="spinner"></div>
+
+            <p>
+                A procurar notícias...
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- ESTADO -->
+
+    <div
+        id="noticiasEstado"
+        class="noticias-estado"
+    ></div>
+
+
+    <!-- ATUALIZAÇÃO -->
+
+    <div
+        id="noticiasAtualizacao"
+        class="last-update"
+    >
+        —
+    </div>
+
+
+</main>
+
+
+<!-- =====================================================
+     RODAPÉ
+===================================================== -->
+
+<footer>
+
+    © Zona da Bola Giovan Doms
+
+</footer>
+
+
+<!-- =====================================================
+     JAVASCRIPT
+===================================================== -->
+
+<script
+    src="noticias.js"
+    defer
+></script>
+
+
+</body>
+</html>
